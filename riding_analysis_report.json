@@ -1,0 +1,224 @@
+{
+    "total_bookings": 150000,
+    "completed_bookings": 93000,
+    "completion_rate": 62.0,
+    "total_revenue": 47260574.0,
+    "average_distance": 26.000492903225535,
+    "average_driver_rating": 4.230992473118317,
+    "average_customer_rating": 4.404583870967736,
+    "status_counts": {
+        "No Driver Found": 10500,
+        "Incomplete": 9000,
+        "Completed": 93000,
+        "Cancelled by Driver": 27000,
+        "Cancelled by Customer": 10500
+    },
+    "vehicle_stats": {
+        "eBike": {
+            "bookings": 10557,
+            "completed": 6551,
+            "revenue": 3298157.0,
+            "distance": 172567.42999999967,
+            "distance_count": 6551,
+            "driver_rating_sum": 27681.999999999975,
+            "driver_rating_count": 6551,
+            "customer_rating_sum": 28850.300000000003,
+            "customer_rating_count": 6551
+        },
+        "Go Sedan": {
+            "bookings": 27141,
+            "completed": 16676,
+            "revenue": 8538560.0,
+            "distance": 433203.2500000039,
+            "distance_count": 16676,
+            "driver_rating_sum": 70569.69999999946,
+            "driver_rating_count": 16676,
+            "customer_rating_sum": 73541.10000000069,
+            "customer_rating_count": 16676
+        },
+        "Auto": {
+            "bookings": 37419,
+            "completed": 23155,
+            "revenue": 11727615.0,
+            "distance": 601788.9000000022,
+            "distance_count": 23155,
+            "driver_rating_sum": 98000.49999999962,
+            "driver_rating_count": 23155,
+            "customer_rating_sum": 101928.29999999983,
+            "customer_rating_count": 23155
+        },
+        "Premier Sedan": {
+            "bookings": 18111,
+            "completed": 11252,
+            "revenue": 5733655.0,
+            "distance": 291946.14000000013,
+            "distance_count": 11252,
+            "driver_rating_sum": 47650.699999999306,
+            "driver_rating_count": 11252,
+            "customer_rating_sum": 49547.700000000244,
+            "customer_rating_count": 11252
+        },
+        "Bike": {
+            "bookings": 22517,
+            "completed": 14034,
+            "revenue": 7144913.0,
+            "distance": 364866.6000000013,
+            "distance_count": 14034,
+            "driver_rating_sum": 59364.59999999918,
+            "driver_rating_count": 14034,
+            "customer_rating_sum": 61804.900000000016,
+            "customer_rating_count": 14034
+        },
+        "Go Mini": {
+            "bookings": 29806,
+            "completed": 18549,
+            "revenue": 9411418.0,
+            "distance": 482085.61999999854,
+            "distance_count": 18549,
+            "driver_rating_sum": 78419.49999999948,
+            "driver_rating_count": 18549,
+            "customer_rating_sum": 81695.30000000076,
+            "customer_rating_count": 18549
+        },
+        "Uber XL": {
+            "bookings": 4449,
+            "completed": 2783,
+            "revenue": 1406256.0,
+            "distance": 71587.90000000008,
+            "distance_count": 2783,
+            "driver_rating_sum": 11795.29999999998,
+            "driver_rating_count": 2783,
+            "customer_rating_sum": 12258.699999999979,
+            "customer_rating_count": 2783
+        }
+    },
+    "payment_stats": {
+        "Unknown": {
+            "bookings": 48000,
+            "revenue": 0.0
+        },
+        "UPI": {
+            "bookings": 45909,
+            "revenue": 21274591.0
+        },
+        "Debit Card": {
+            "bookings": 8239,
+            "revenue": 3807075.0
+        },
+        "Cash": {
+            "bookings": 25367,
+            "revenue": 11756071.0
+        },
+        "Uber Wallet": {
+            "bookings": 12276,
+            "revenue": 5669070.0
+        },
+        "Credit Card": {
+            "bookings": 10209,
+            "revenue": 4753767.0
+        }
+    },
+    "top_customer_cancel_reasons": [
+        [
+            "Wrong Address",
+            2362
+        ],
+        [
+            "Change of plans",
+            2353
+        ],
+        [
+            "Driver is not moving towards pickup location",
+            2335
+        ],
+        [
+            "Driver asked to cancel",
+            2295
+        ],
+        [
+            "AC is not working",
+            1155
+        ]
+    ],
+    "top_driver_cancel_reasons": [
+        [
+            "Customer related issue",
+            6837
+        ],
+        [
+            "The customer was coughing/sick",
+            6751
+        ],
+        [
+            "Personal & Car related issues",
+            6726
+        ],
+        [
+            "More than permitted people in there",
+            6686
+        ]
+    ],
+    "top_incomplete_reasons": [
+        [
+            "Customer Demand",
+            3040
+        ],
+        [
+            "Vehicle Breakdown",
+            3012
+        ],
+        [
+            "Other Issue",
+            2948
+        ]
+    ],
+    "hourly_bookings": {
+        "0": 1373,
+        "1": 1360,
+        "2": 1339,
+        "3": 1383,
+        "4": 1321,
+        "5": 2786,
+        "6": 4160,
+        "7": 5450,
+        "8": 6861,
+        "9": 8234,
+        "10": 9577,
+        "11": 8390,
+        "12": 7006,
+        "13": 5470,
+        "14": 7031,
+        "15": 8202,
+        "16": 9633,
+        "17": 11044,
+        "18": 12397,
+        "19": 11047,
+        "20": 9630,
+        "21": 8103,
+        "22": 5441,
+        "23": 2762
+    },
+    "daily_bookings": {
+        "0": 21644,
+        "1": 21391,
+        "2": 21413,
+        "3": 21215,
+        "4": 21397,
+        "5": 21542,
+        "6": 21398
+    },
+    "monthly_bookings": {
+        "2024-01": 12861,
+        "2024-02": 11927,
+        "2024-03": 12719,
+        "2024-04": 12199,
+        "2024-05": 12778,
+        "2024-06": 12440,
+        "2024-07": 12897,
+        "2024-08": 12636,
+        "2024-09": 12248,
+        "2024-10": 12651,
+        "2024-11": 12394,
+        "2024-12": 12250
+    }
+}
